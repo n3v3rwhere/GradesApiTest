@@ -1,0 +1,18 @@
+# Python virtual environment
+.venv/
+
+# Environment variables and database credentials
+.env
+
+# Python cache directories
+__pycache__/
+*.pyc
+
+# Pytest cache
+.pytest_cache/
+
+# macOS metadata
+.DS_Store
+
+# Visual Studio Code settings
+.vscode/
